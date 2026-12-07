@@ -1,0 +1,35 @@
+dataset:
+  name: dair-ai/emotion
+  text_column: text
+  label_column: label
+
+labels:
+  0: sadness
+  1: joy
+  2: love
+  3: anger
+  4: fear
+  5: surprise
+
+preprocessing:
+  vocabulary_size: 10000
+  max_sequence_length: 41
+  padding: post
+  truncating: post
+  oov_token: "<UNK>"
+
+models:
+  embedding_dim: 128
+  recurrent_units: 64
+  learning_rate: 0.001
+  epochs: 15
+  batch_size: 32
+  random_state: 42
+  patience: 3
+  tfidf_max_features: 10000
+
+paths:
+  data_processed: data/processed
+  models: models
+  reports: reports
+  figures: reports/figures

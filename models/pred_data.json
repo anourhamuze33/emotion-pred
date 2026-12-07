@@ -1,0 +1,14 @@
+{
+    "model_type": "keras",
+    "model_name": "lstm",
+    "max_sequence_length": 41,
+    "vocabulary_size": 10000,
+    "labels": {
+        "0": "sadness",
+        "1": "joy",
+        "2": "love",
+        "3": "anger",
+        "4": "fear",
+        "5": "surprise"
+    }
+}
